@@ -6,6 +6,7 @@ Simple GTK package manager front-end for apk (Alpine Linux).
 
 ## Requirements
 Alpine Linux, Python 3, GTK 3, PyGObject, doas:
+
     doas apk add py3-gobject3 gtk+3.0
 
 ## Install

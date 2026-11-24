@@ -9,10 +9,17 @@ Alpine Linux, Python 3, GTK 3, PyGObject, doas:
     doas apk add py3-gobject3 gtk+3.0
 
 ## Install
-    doas apk add alpine-sdk   # or: git clone + install.sh
-Quick way:
-    doas sh install.sh
-Or via package (recommended on Alpine): see packaging/APKBUILD.
 
+### Quick way:
+
+Clone git repository (or manually download as a zip).
+Then go into its directory and install:
+
+    doas sh install.sh
+
+### Via package (recommended on Alpine): see packaging/APKBUILD.
+
+    doas apk add alpine-sdk  
+    
 ## Uninstall
     doas sh uninstall.sh

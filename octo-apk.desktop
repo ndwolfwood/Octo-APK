@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Octo-APK
+Comment=GUI package manager for apk
+Exec=octo-apk
+Icon=octo-apk
+Categories=System;PackageManager;
+Terminal=false
+Path=
+StartupNotify=false

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+#
+# Octo-APK v2.1.1 — GUI package manager for Alpine Linux (apk)
 
 import gi
 import os

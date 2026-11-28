@@ -9,7 +9,7 @@ install -Dm644 octo-apk.desktop \
 
 if [ -f octo-apk.png ]; then
 	install -Dm644 octo-apk.png \
-		"$PREFIX"/share/icons/hicolor/128x128/apps/octo-apk.png
+		"$PREFIX"/share/icons/hicolor/64x64/apps/octo-apk.png
 fi
 
 echo "Installed. Run 'octo-apk' or use your application menu."

@@ -1,7 +1,3 @@
-# !!! DISCLAIMER !!!
-
-This GUI package manager was made for my personal usage, it is rough and not that user-fiendly, but it works. Use at your own risk!
-
 # Octo-APK
 
 Simple GTK package manager front-end for apk (Alpine Linux).
